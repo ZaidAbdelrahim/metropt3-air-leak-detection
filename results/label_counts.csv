@@ -1,0 +1,4 @@
+split,failure,normal,post_buffer,pre_buffer,total_valid_intervals
+test,994,29301,848,978,32121
+train,0,10523,0,0,10523
+validation,0,7869,0,0,7869

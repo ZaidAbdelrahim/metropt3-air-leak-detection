@@ -1,0 +1,10 @@
+,value
+train_valid_intervals,10523
+train_grid_intervals,12384
+train_missing_intervals,1861
+missing_share_percent,15.0
+frozen_intervals,6
+days_with_TP2_daily_mean_above_3_bar,2020-03-12
+intervals_with_A_score_above_chosen_k,333
+oil_temperature_std_median_Feb,0.274
+oil_temperature_std_median_Mar,1.432

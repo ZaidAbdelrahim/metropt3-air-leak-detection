@@ -1,0 +1,19 @@
+check,model,threshold,events_inside_window,events_with_lead,false_alarms,FA_per_calendar_day
+N consecutive intervals = 1,A: threshold rule,5.1,1,2,5,0.036
+N consecutive intervals = 1,B: Isolation Forest,0.727,0,0,9,0.066
+N consecutive intervals = 3,A: threshold rule,3.8,4,4,16,0.117
+N consecutive intervals = 3,B: Isolation Forest,0.639,4,4,14,0.102
+N consecutive intervals = 6,A: threshold rule,2.55,4,4,11,0.08
+N consecutive intervals = 6,B: Isolation Forest,0.503,4,4,87,0.634
+buffer length = 12 h (counting only),A: threshold rule,3.8,4,4,16,0.117
+buffer length = 12 h (counting only),B: Isolation Forest,0.639,4,4,14,0.102
+buffer length = 24 h (counting only),A: threshold rule,3.8,4,4,16,0.117
+buffer length = 24 h (counting only),B: Isolation Forest,0.639,4,4,14,0.102
+buffer length = 48 h (counting only),A: threshold rule,3.8,4,4,15,0.109
+buffer length = 48 h (counting only),B: Isolation Forest,0.639,4,4,13,0.095
+stated maintenance times NOT used to extend screened zone (24 h after end only),A: threshold rule,3.8,4,4,16,0.117
+stated maintenance times NOT used to extend screened zone (24 h after end only),B: Isolation Forest,0.639,4,4,14,0.102
+alternative reading: maintenance 30 Apr 12:00 belongs to leak 1,A: threshold rule,3.8,4,4,13,0.095
+alternative reading: maintenance 30 Apr 12:00 belongs to leak 1,B: Isolation Forest,0.639,4,4,11,0.08
+training without 12 Mar 2020 (unreported unusual day),A: threshold rule,4.15,4,4,14,0.102
+training without 12 Mar 2020 (unreported unusual day),B: Isolation Forest,0.666,4,4,15,0.109

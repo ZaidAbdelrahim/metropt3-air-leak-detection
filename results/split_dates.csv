@@ -1,0 +1,4 @@
+split,from,until_exclusive,purpose,valid_intervals
+train,2020-02-01,2020-03-15 00:00:00,fit scaler + models (report-screened normal only),10523
+validation,2020-03-15,2020-04-17 00:00:00,choose thresholds (no documented failure inside),7869
+test,2020-04-17,2020-09-01 04:00:00,"final evaluation, used once (contains 4 documented air leaks)",32121

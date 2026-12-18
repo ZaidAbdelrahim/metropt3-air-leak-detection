@@ -1,0 +1,5 @@
+case,from,to,n_intervals,TP2_mean_median,TP2_std_median,Motor_current_mean_median,Motor_current_std_median,Oil_temperature_mean_median,Oil_temperature_std_median,score_A_median,score_B_median
+E1 failure 3 (weakest event),2020-06-05 10:00:00,2020-06-07 14:30:00,573,7.918,0.601,5.497,0.142,75.54,0.119,3.879,0.659
+E2 longest false alarm,2020-06-22 15:25:00,2020-06-25 05:10:00,741,8.39,0.0,5.575,0.0,65.15,0.0,4.14,0.648
+E3 failure 1 first 2 h,2020-04-18 00:00:00,2020-04-18 02:00:00,23,8.471,0.557,5.64,0.152,73.983,0.147,4.184,0.666
+E2b false alarms 19-20 May,2020-05-19 22:35:00,2020-05-20 19:50:00,255,7.84,0.563,5.477,0.134,73.892,0.161,3.836,0.655

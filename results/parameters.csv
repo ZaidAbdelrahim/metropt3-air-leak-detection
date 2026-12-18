@@ -1,0 +1,17 @@
+parameter,value
+random_seed,42
+interval,5min
+min_samples_per_interval,15
+signals,"TP2, Motor_current, Oil_temperature"
+features,"TP2_mean, TP2_std, Motor_current_mean, Motor_current_std, Oil_temperature_mean, Oil_temperature_std"
+train_intervals,10523
+pre_buffer_h,24
+post_buffer_h_or_maintenance,24
+alarm_N_consecutive,3
+alarm_merge_min,60
+lead_window_h,24
+validation_FA_budget_per_monitored_day,0.2
+thresholdA_k,3.8
+thresholdB_score,0.6393
+IF_trees,200
+IF_contamination,auto (threshold set on validation)

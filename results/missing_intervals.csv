@@ -1,0 +1,10 @@
+,value
+expected_intervals,61392.0
+present_intervals,50782.0
+absent_intervals,10610.0
+absent_percent,17.3
+partial_intervals_dropped,269.0
+valid_intervals_kept,50513.0
+missing_runs,244.0
+missing_runs_longer_than_1h,152.0
+longest_missing_run_h,47.9

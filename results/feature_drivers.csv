@@ -1,0 +1,13 @@
+model,feature,median_z_flagged,median_z_unflagged,median_raw_flagged,median_raw_unflagged,n_flagged
+A: threshold rule,TP2_mean,4.14,-0.5,8.39,-0.011,2110
+A: threshold rule,TP2_std,-0.34,-0.59,0.462,0.001,2110
+A: threshold rule,Motor_current_mean,2.2,0.2,5.575,1.972,2110
+A: threshold rule,Motor_current_std,-0.67,0.14,0.119,0.887,2110
+A: threshold rule,Oil_temperature_mean,2.43,1.02,72.721,64.692,2110
+A: threshold rule,Oil_temperature_std,-0.71,0.16,0.117,1.132,2110
+B: Isolation Forest,TP2_mean,4.11,-0.5,8.338,-0.011,2300
+B: Isolation Forest,TP2_std,-0.33,-0.59,0.478,0.001,2300
+B: Isolation Forest,Motor_current_mean,2.2,0.18,5.575,1.944,2300
+B: Isolation Forest,Motor_current_std,-0.67,0.17,0.12,0.921,2300
+B: Isolation Forest,Oil_temperature_mean,2.56,1.01,73.486,64.614,2300
+B: Isolation Forest,Oil_temperature_std,-0.71,0.18,0.119,1.154,2300
