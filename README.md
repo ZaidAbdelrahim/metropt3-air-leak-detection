@@ -1,6 +1,6 @@
 # MetroPT-3 project: Isolation Forest vs threshold rule for compressor air leaks
 
-Course: Machine Intelligence I, GJU (Dr Sahar Qaadan). Dataset 10, MetroPT-3 (UCI, https://doi.org/10.24432/C5VW3R).
+Course: Artificial Intelligence in Maintenance, GJU (Dr Sahar Qaadan). Dataset 10, MetroPT-3 (UCI, https://doi.org/10.24432/C5VW3R).
 
 **Question:** can an unsupervised detector trained only on normal compressor operation flag the documented air leaks, and how does it compare with a simple threshold rule (detected leaks, false alarms per day)?
 
